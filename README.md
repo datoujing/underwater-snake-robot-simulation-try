@@ -35,22 +35,20 @@ The script prints summary metrics and saves:
 sci03_no_plot_results.mat
 ```
 
-## DOI Release Workflow
+## DOI
 
-A DOI cannot be generated from a local folder alone. To obtain a DOI:
-
-1. Create a public GitHub repository with the contents of this folder.
-2. Connect the repository to Zenodo at <https://zenodo.org/account/settings/github/>.
-3. Create a GitHub release, for example `v1.0.0`.
-4. Zenodo will archive the release and mint a DOI.
-5. Replace the placeholder DOI in `CITATION.cff` and `.zenodo.json` with the minted DOI.
-
-After release, the DOI URL will look like:
+Zenodo concept DOI:
 
 ```text
-https://doi.org/10.5281/zenodo.XXXXXXX
+https://doi.org/10.5281/zenodo.20486753
+```
+
+Archived version DOI:
+
+```text
+https://doi.org/10.5281/zenodo.20486754
 ```
 
 ## Citation
 
-Please cite the archived Zenodo DOI after it is minted.
+Please cite the Zenodo concept DOI so that citations resolve to the latest archived version.

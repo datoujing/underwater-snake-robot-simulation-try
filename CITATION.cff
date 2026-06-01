@@ -9,9 +9,9 @@ authors:
     given-names: "Haitao"
   - family-names: "Wang"
     given-names: "Yanyan"
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-06-01"
 license: MIT
 repository-code: "https://github.com/datoujing/underwater-snake-robot-simulation-try"
-doi: "10.5281/zenodo.TBD"
+doi: "10.5281/zenodo.20486753"
 abstract: "MATLAB simulation code for robust path following of an underwater snake robot, including path following, joint tracking, controller comparison, and disturbance observer benchmarks."

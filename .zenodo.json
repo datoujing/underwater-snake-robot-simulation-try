@@ -14,7 +14,8 @@
     }
   ],
   "license": "MIT",
-  "version": "1.0.0",
+  "version": "1.0.1",
+  "doi": "10.5281/zenodo.20486753",
   "keywords": [
     "underwater snake robot",
     "path following",
@@ -27,6 +28,11 @@
       "identifier": "https://github.com/datoujing/underwater-snake-robot-simulation-try",
       "relation": "isSupplementTo",
       "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.20486753",
+      "relation": "isVersionOf",
+      "scheme": "doi"
     }
   ]
 }
