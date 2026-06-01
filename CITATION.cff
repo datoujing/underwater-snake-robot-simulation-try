@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "Robust Path Following Simulation Code for an Underwater Snake Robot"
+message: "If you use this simulation code, please cite the archived DOI."
+type: software
+authors:
+  - family-names: "Liu"
+    given-names: "Jing"
+  - family-names: "Zhu"
+    given-names: "Haitao"
+  - family-names: "Wang"
+    given-names: "Yanyan"
+version: "1.0.0"
+date-released: "2026-06-01"
+license: MIT
+repository-code: "https://github.com/datoujing/underwater-snake-robot-simulation-try"
+doi: "10.5281/zenodo.TBD"
+abstract: "MATLAB simulation code for robust path following of an underwater snake robot, including path following, joint tracking, controller comparison, and disturbance observer benchmarks."

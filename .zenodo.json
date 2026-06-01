@@ -1,0 +1,32 @@
+{
+  "title": "Robust Path Following Simulation Code for an Underwater Snake Robot",
+  "upload_type": "software",
+  "description": "MATLAB simulation code for underwater snake robot robust path following, including non-graphical reproducibility scripts and simulation-output data generation.",
+  "creators": [
+    {
+      "name": "Liu, Jing"
+    },
+    {
+      "name": "Zhu, Haitao"
+    },
+    {
+      "name": "Wang, Yanyan"
+    }
+  ],
+  "license": "MIT",
+  "version": "1.0.0",
+  "keywords": [
+    "underwater snake robot",
+    "path following",
+    "MATLAB",
+    "sliding mode control",
+    "disturbance observer"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/datoujing/underwater-snake-robot-simulation-try",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
